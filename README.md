@@ -15,6 +15,7 @@ Ich kümmere mich um das Nachfüllen und die Bezahlungsmöglichkeiten. So haben 
 | Monster White      | 1.70        |
 | Red Bull           | 1.50        |
 | Guarana            | 1.30        |
+| Schnitzwasser      | 1.05        |
 
 ---
 
